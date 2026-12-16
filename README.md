@@ -34,5 +34,5 @@ An interactive Tableau dashboard built on the order-level triage report (`swiggy
 * **Top 10 Restaurants by Refund**: Ranks the top 10 restaurants by total refund amount so operations teams can spot high-refund merchants quickly[cite: 8, 9].
 * **Cross-Filtering**: Clicking a support priority tier dynamically filters the top-refund restaurant view.
 
-* **Live View (Tableau Public)**: `https://public.tableau.com/app/profile/parveen.parveen8394/viz/Swiggy_orders_analytics_/Dashboard1`[cite: 11]
+* **Live View (Tableau Public)**: [Swiggy Orders Analytics Dashboard](https://public.tableau.com/app/profile/parveen.parveen8394/viz/Swiggy_orders_analytics_/Dashboard1)
 * **Packaged Workbook**: `./dashboard/swiggy_order_quality_dashboard.twbx` (update the filename if your saved `.twbx` has a different name)
