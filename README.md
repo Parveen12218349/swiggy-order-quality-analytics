@@ -28,11 +28,11 @@ This project unifies **5,000 orders** across three source formats and produces a
 
 ## Interactive Tableau Dashboard
 
-An interactive Tableau dashboard built on the order-level triage report (`swiggy_order_quality_report.csv`) to explore support workload and refund concentration across **5,000 orders**:
+An interactive Tableau dashboard built on the order-level triage report (swiggy_order_quality_report.csv) to explore support workload and refund concentration across 5,000 orders:
 
-* **Orders by Priority**: Compares order volume across **High** (444), **Medium** (2,199), and **Low** (2,357) support priority tiers[cite: 3].
-* **Top 10 Restaurants by Refund**: Ranks the top 10 restaurants by total refund amount so operations teams can spot high-refund merchants quickly[cite: 8, 9].
+* **Orders by Priority**: Compares order volume across High (444), Medium (2,199), and Low (2,357) support priority tiers.
+* **Top 10 Restaurants by Refund**: Ranks the top 10 restaurants by total refund amount so operations teams can spot high-refund merchants quickly.
 * **Cross-Filtering**: Clicking a support priority tier dynamically filters the top-refund restaurant view.
 
 * **Live View (Tableau Public)**: [Swiggy Orders Analytics Dashboard](https://public.tableau.com/app/profile/parveen.parveen8394/viz/Swiggy_orders_analytics_/Dashboard1)
-* **Packaged Workbook**: [Swiggy_orders_analytics..twbx](./Swiggy_orders_analytics..twbx)
+* **Packaged Workbook**: [Swiggy_orders_analytics..twbx](https://github.com/Parveen12218349/swiggy-order-quality-analytics/blob/main/Swiggy_orders_analytics..twbx)
