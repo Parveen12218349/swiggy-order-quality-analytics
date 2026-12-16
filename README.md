@@ -25,3 +25,14 @@ This project unifies **5,000 orders** across three source formats and produces a
 * **Language & Library**: Python, Pandas
 * **Environment**: Google Colab
 * **Formats**: CSV, Excel (`.xlsx`), JSON
+
+## Interactive Tableau Dashboard
+
+An interactive Tableau dashboard built on the order-level triage report (`swiggy_order_quality_report.csv`) to explore support workload and refund concentration across **5,000 orders**:
+
+* **Orders by Priority**: Compares order volume across **High** (444), **Medium** (2,199), and **Low** (2,357) support priority tiers[cite: 3].
+* **Top 10 Restaurants by Refund**: Ranks the top 10 restaurants by total refund amount so operations teams can spot high-refund merchants quickly[cite: 8, 9].
+* **Cross-Filtering**: Clicking a support priority tier dynamically filters the top-refund restaurant view.
+
+* **Live View (Tableau Public)**: `https://public.tableau.com/app/profile/parveen.parveen8394/viz/Swiggy_orders_analytics_/Dashboard1`[cite: 11]
+* **Packaged Workbook**: `./dashboard/swiggy_order_quality_dashboard.twbx` (update the filename if your saved `.twbx` has a different name)
