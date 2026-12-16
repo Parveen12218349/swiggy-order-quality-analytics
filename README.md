@@ -35,4 +35,4 @@ An interactive Tableau dashboard built on the order-level triage report (`swiggy
 * **Cross-Filtering**: Clicking a support priority tier dynamically filters the top-refund restaurant view.
 
 * **Live View (Tableau Public)**: [Swiggy Orders Analytics Dashboard](https://public.tableau.com/app/profile/parveen.parveen8394/viz/Swiggy_orders_analytics_/Dashboard1)
-* **Packaged Workbook**: `./dashboard/swiggy_order_quality_dashboard.twbx` (update the filename if your saved `.twbx` has a different name)
+* **Packaged Workbook**: `./swiggy_order_quality_dashboard.twbx` (update the filename if your saved `.twbx` has a different name)
